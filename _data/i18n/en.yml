@@ -133,7 +133,7 @@ support:
   faq:
     - icon: ti-device-mobile
       q: Which devices does Wordnerd 3D support?
-      a: iPhone and iPad running iOS 16 or later, and Android phones and tablets running Android 7.0 or later.
+      a: iPhone and iPad running iOS 17 or later, and Android phones and tablets running Android 7.0 or later.
     - icon: ti-restore
       q: How do I restore my purchases?
       a: Go to the settings menu in the app and tap "Restore Purchases." Make sure you are signed in with the same account used to make the original purchase.
