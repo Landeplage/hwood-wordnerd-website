@@ -54,6 +54,8 @@ nb/…                      Norwegian page shells + long-form Markdown
 
 The per-language shells under `nb/` are identical to their English counterparts, and that's expected — they're routing stubs, not content. Jekyll only emits a page where a source file exists, so deleting one deletes that Norwegian page. `i18n.html` derives `ref` (the language-independent path: `/nb/support/` → `/support/`) and `tkey` (which block of the string table holds the copy) from the URL, so the stubs carry no metadata that can drift.
 
+Visitors are sent to their language by `lang-detect.html`: their explicit choice, else the browser's, and only from unprefixed pages. Pages listed in `reader_lang_paths` (`_config.yml`; the invite page) redirect from every prefix, because the app puts the *sharer's* language in the link. That prefix still decides the link preview (crawlers and the sender's phone don't run the script), and the reader still lands in their own language.
+
 In a template, read strings through the fallback chain so a missing translation degrades to English rather than to a blank:
 
 ```liquid

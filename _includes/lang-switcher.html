@@ -24,6 +24,11 @@ Requires `lang`, `t` and `ref` in scope — include i18n.html first.
   document.querySelectorAll("[data-set-lang]").forEach(function (link) {
     link.addEventListener("click", function () {
       try { localStorage.setItem("wn_lang", link.getAttribute("data-set-lang")); } catch (e) {}
+      // Keep the query (an invite's ?u=), but not a ?lang= that would undo this choice.
+      var params = new URLSearchParams(window.location.search);
+      params.delete("lang");
+      var query = params.toString();
+      link.href = link.pathname + (query ? "?" + query : "") + window.location.hash;
     });
   });
 

@@ -20,6 +20,12 @@ languages:
   - en
   - nb
 
+# Pages the app shares, by ref (the unprefixed path). Their language prefix is
+# the sharer's, which says nothing about the reader, so lang-detect.html routes
+# them by the reader's browser from every prefix, not only the root.
+reader_lang_paths:
+  - /invite/
+
 # Give every page a `lang` without per-file front matter. Later scopes win in
 # Jekyll, so files under nb/ get "nb" and everything else falls back to "en".
 defaults:

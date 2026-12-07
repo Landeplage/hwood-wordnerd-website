@@ -11,10 +11,20 @@ Four rules keep this loop-free by construction:
      the Back button leaves the site instead of bouncing.
   4. ?lang=xx counts as an explicit choice and is remembered.
 
+Pages in `reader_lang_paths` (links the app shares) are the exception to rules
+1 and 3: their prefix is the sharer's language, so every copy redirects to the
+reader's, falling back to the default when the browser asks for nothing we
+have. They stay loop-free because the target depends only on the reader
+(?lang, localStorage, the browser), never on the page, so every copy agrees on
+it and at most one redirect happens. The prefixed copy still serves its own
+language to crawlers, so a link preview speaks the sharer's language.
+
 Crawlers that don't run JS see the plain default-language page, which is what
 the canonical and hreflang tags advertise — no cloaking.
 {%- endcomment -%}
 {%- include i18n.html -%}
+{%- assign follows_reader = false -%}
+{%- if site.reader_lang_paths contains ref -%}{%- assign follows_reader = true -%}{%- endif -%}
 {%- comment -%}
 Only languages this page exists in go into ALT, so a page that sets
 `translated: [en]` can never redirect to a URL that would 404.
@@ -28,6 +38,7 @@ Only languages this page exists in go into ALT, so a page that sets
         var SUPPORTED = {{ site.languages | jsonify }};
         var DEFAULT = {{ site.default_lang | jsonify }};
         var PAGE_LANG = {{ lang | jsonify }};
+        var FOLLOWS_READER = {{ follows_reader | jsonify }};
         var ALT = {{ alt_urls }};
         var KEY = "wn_lang";
 
@@ -42,7 +53,7 @@ Only languages this page exists in go into ALT, so a page that sets
           try { localStorage.setItem(KEY, explicit); } catch (e) {}
         }
 
-        if (PAGE_LANG !== DEFAULT) return; // rule 1
+        if (PAGE_LANG !== DEFAULT && !FOLLOWS_READER) return; // rule 1
 
         var target = explicit;
         if (!target) {
@@ -50,17 +61,20 @@ Only languages this page exists in go into ALT, so a page that sets
         }
 
         if (!target) { // rule 3: guess from the browser, once per tab
-          try {
-            if (sessionStorage.getItem(KEY + "_auto")) return;
-            sessionStorage.setItem(KEY + "_auto", "1");
-          } catch (e) {}
+          if (!FOLLOWS_READER) {
+            try {
+              if (sessionStorage.getItem(KEY + "_auto")) return;
+              sessionStorage.setItem(KEY + "_auto", "1");
+            } catch (e) {}
+          }
           var preferred = navigator.languages || [navigator.language];
           for (var i = 0; i < preferred.length && !target; i++) {
             target = normalize(preferred[i]);
           }
+          if (!target && FOLLOWS_READER) target = DEFAULT;
         }
 
-        if (!target || target === DEFAULT) return; // rule 2
+        if (!target || target === PAGE_LANG) return; // rule 2
         var dest = ALT[target];
         if (dest && dest !== window.location.pathname) {
           window.location.replace(dest + window.location.search + window.location.hash);
