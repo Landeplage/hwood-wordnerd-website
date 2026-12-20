@@ -51,10 +51,16 @@
           {{ ti.free_note | default: ti_en.free_note }}
         </p>
 
-        <p class="invite-hint" id="invite-hint" hidden>
-          <i class="ti ti-search" aria-hidden="true"></i>
-          <span>{{ ti.hint | default: ti_en.hint }}</span>
-        </p>
+        <div class="invite-hint" id="invite-hint" hidden>
+          <p class="invite-hint-text">
+            <i class="ti ti-link" aria-hidden="true"></i>
+            <span id="invite-hint-body">{{ ti.hint | default: ti_en.hint }}</span>
+          </p>
+          <button type="button" class="invite-copy" id="invite-copy">
+            <i class="ti ti-copy" aria-hidden="true"></i>
+            <span id="invite-copy-label">{{ ti.copy_username | default: ti_en.copy_username }}</span>
+          </button>
+        </div>
       </div>
 
       <ul class="invite-perks">
@@ -81,25 +87,91 @@
 </section>
 
 {%- capture headline_from -%}{{ ti.headline_from | default: ti_en.headline_from }}{%- endcapture -%}
+{%- capture hint_text -%}{{ ti.hint | default: ti_en.hint }}{%- endcapture -%}
+{%- capture copy_label -%}{{ ti.copy_username | default: ti_en.copy_username }}{%- endcapture -%}
+{%- capture copied_label -%}{{ ti.copied | default: ti_en.copied }}{%- endcapture -%}
 <script>
   (function () {
     var params = new URLSearchParams(window.location.search);
     var name = params.get("u"); // already percent-decoded by URLSearchParams
     if (!name || name.length === 0 || name.length > 32) return;
 
+    function renderWithName(el, template) {
+      var parts = template.split("[name]");
+      el.textContent = "";
+      for (var i = 0; i < parts.length; i++) {
+        if (i > 0) {
+          var strong = document.createElement("strong");
+          strong.textContent = name;
+          el.appendChild(strong);
+        }
+        el.appendChild(document.createTextNode(parts[i]));
+      }
+    }
+
     // The template carries [name] so locales can place the username anywhere
     // in the sentence, not just at the front.
-    var parts = {{ headline_from | jsonify }}.split("[name]");
-    var line = document.getElementById("invite-line");
-    line.textContent = "";
-    for (var i = 0; i < parts.length; i++) {
-      if (i > 0) {
-        var strong = document.createElement("strong");
-        strong.textContent = name;
-        line.appendChild(strong);
-      }
-      line.appendChild(document.createTextNode(parts[i]));
+    renderWithName(document.getElementById("invite-line"), {{ headline_from | jsonify }});
+    renderWithName(document.getElementById("invite-hint-body"), {{ hint_text | jsonify }});
+
+    // Pass the inviter through Google Play Install Referrer so Android installs
+    // recover the invite automatically on first launch.
+    var playLink = document.querySelector("[data-play-store-link]");
+    if (playLink && playLink.href) {
+      try {
+        var playUrl = new URL(playLink.href);
+        playUrl.searchParams.set("referrer", "invite_u=" + encodeURIComponent(name));
+        playLink.href = playUrl.toString();
+      } catch (e) {}
     }
+
+    var copyBtn = document.getElementById("invite-copy");
+    var copyLabel = document.getElementById("invite-copy-label");
+    var copyIcon = copyBtn ? copyBtn.querySelector("i") : null;
+    var defaultLabel = {{ copy_label | jsonify }};
+    var doneLabel = {{ copied_label | jsonify }};
+    var resetTimer = null;
+
+    function showCopied() {
+      if (!copyBtn || !copyLabel) return;
+      copyBtn.classList.add("is-copied");
+      copyLabel.textContent = doneLabel;
+      if (copyIcon) copyIcon.className = "ti ti-check";
+      if (resetTimer) clearTimeout(resetTimer);
+      resetTimer = setTimeout(function () {
+        copyBtn.classList.remove("is-copied");
+        copyLabel.textContent = defaultLabel;
+        if (copyIcon) copyIcon.className = "ti ti-copy";
+      }, 2000);
+    }
+
+    function fallbackCopy(text) {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      try {
+        document.execCommand("copy");
+        showCopied();
+      } catch (e) {}
+      document.body.removeChild(area);
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(name).then(showCopied, function () {
+            fallbackCopy(name);
+          });
+        } else {
+          fallbackCopy(name);
+        }
+      });
+    }
+
     document.getElementById("invite-hint").hidden = false;
   })();
 </script>

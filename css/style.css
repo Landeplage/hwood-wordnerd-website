@@ -1393,7 +1393,7 @@ main > .invite-stage:first-child {
 }
 
 .invite-free,
-.invite-hint {
+.invite-hint-text {
   display: flex;
   /* Both lines wrap on narrow screens, so pin the glyph to the first line
      rather than letting it float to the vertical middle. */
@@ -1404,8 +1404,17 @@ main > .invite-stage:first-child {
   margin: 1rem 0 0;
 }
 
+.invite-hint-text {
+  margin: 0;
+}
+
+.invite-hint-text strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
 .invite-free i,
-.invite-hint i {
+.invite-hint-text i {
   font-size: 1.1em;
   color: var(--accent);
   flex: none;
@@ -1413,8 +1422,45 @@ main > .invite-stage:first-child {
 }
 
 .invite-hint {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-top: 1rem;
   padding-top: 1rem;
   border-top: 1px solid var(--border);
+}
+
+.invite-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.invite-copy i {
+  font-size: 1.05em;
+  color: var(--accent);
+}
+
+.invite-copy:hover,
+.invite-copy:focus-visible {
+  border-color: var(--accent);
+  color: var(--heading);
+}
+
+.invite-copy.is-copied {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 /* The hint only makes sense once a username is on the page, and it starts out
@@ -1534,12 +1580,16 @@ main > .invite-stage:first-child {
 
   .invite-card .store-badges,
   .invite-free,
-  .invite-hint {
+  .invite-hint-text {
     justify-content: center;
   }
 
-  .invite-free,
   .invite-hint {
+    align-items: center;
+  }
+
+  .invite-free,
+  .invite-hint-text {
     text-align: left;
   }
 

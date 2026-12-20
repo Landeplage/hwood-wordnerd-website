@@ -156,7 +156,9 @@ invite:
   # Keep the placeholder — locales that need the name mid-sentence depend on it.
   headline_from: "[name] has invited you to play Wordnerd 3D!"
   blurb: "A word game like no other: build words in three dimensions, in all six directions, and outsmart your friends."
-  hint: Already have the app? Search for the username above to start a game.
+  hint: "After installing, tap the invite link in your message again — or search for [name] in the app."
+  copy_username: Copy username
+  copied: Copied
   eyebrow: You're invited
   free_note: Free to download. Play your first game in minutes.
   art_alt: Wordnerd 3D on a phone
