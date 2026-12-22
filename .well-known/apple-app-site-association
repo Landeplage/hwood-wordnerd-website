@@ -31,6 +31,22 @@
           {
             "/": "/*/invite/*",
             "comment": "Any deeper localized invite path"
+          },
+          {
+            "/": "/daily",
+            "comment": "Daily puzzle without trailing slash"
+          },
+          {
+            "/": "/daily/",
+            "comment": "Shared daily puzzles: /daily/?w=list"
+          },
+          {
+            "/": "/*/daily",
+            "comment": "Localized daily puzzle without trailing slash: /nb/daily"
+          },
+          {
+            "/": "/*/daily/",
+            "comment": "Localized daily puzzles: /nb/daily/?w=list"
           }
         ],
         "paths": [
@@ -39,7 +55,11 @@
           "/invite/*",
           "/*/invite",
           "/*/invite/",
-          "/*/invite/*"
+          "/*/invite/*",
+          "/daily",
+          "/daily/",
+          "/*/daily",
+          "/*/daily/"
         ]
       }
     ]

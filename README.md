@@ -32,21 +32,28 @@ Use square brackets for placeholders such as `[name]`. Empty strings trigger fal
 1. Add its code to `languages` and a matching `defaults` scope in [_config.yml](_config.yml).
 2. Translate [en.yml](_data/i18n/en.yml) and update `lang_names` in every language.
    Add badges and screenshots under `content/img/<code>/`. Set image keys as files arrive.
-3. Copy the home, support, invite and get HTML shells under the language prefix.
+3. Copy the home, support, invite, daily and get HTML shells under the language prefix.
    Preserve `noindex` and `store_redirect` where present.
 4. Translate press, privacy, terms and delete-account pages. For partial coverage,
    list available languages in the page's `translated` front matter.
-5. Add the `/<code>/invite` path in the client's `autoloads/deeplink/deeplink.tscn`.
+5. Add the `/<code>/invite` and `/<code>/daily` paths in the client's `autoloads/deeplink/deeplink.tscn`.
    The [Apple association file](.well-known/apple-app-site-association) already matches
    language prefixes. [Android App Links](.well-known/assetlinks.json) use the Play
    app signing certificate fingerprint.
 
-## Invite and download links
+## Invite, daily puzzle and download links
 
 [Language detection](_includes/lang-detect.html) normally redirects from unprefixed
-pages, preferring the visitor's choice over browser language. Invite pages are in
+pages, preferring the visitor's choice over browser language. Invite and daily pages are in
 `reader_lang_paths` so any prefix can redirect. The link preview keeps the sender's
 language while the visitor sees their own.
+
+[The daily puzzle page](_includes/pages/daily.html) is where shared puzzles lead. It opens the
+app where that is installed, and otherwise [draws](js/daily.js) the open puzzle's board and rack
+from the game server (`game_api_url`), above the store badges. `?w=<list>` picks the word list,
+with English as the fallback. When it isn't the reader's language, a link leads to theirs
+(`daily.switch`, only for languages with a word list). Preview it against a local server with
+`localhost:4000/daily/?api=http://localhost:3000`.
 
 [The download page](get/index.html) shows store badges before
 [opening the device's store](_includes/store-redirect.html) once per tab.

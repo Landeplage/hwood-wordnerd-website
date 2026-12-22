@@ -1760,3 +1760,245 @@ main > .invite-stage:first-child {
     flex-grow: 0;
   }
 }
+
+/* ---------- Daily puzzle ---------- */
+main > .daily-stage:first-child {
+  margin-top: -2.5rem;
+  margin-bottom: -4rem;
+}
+
+.daily-stage {
+  padding: 4rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(ellipse at 70% 40%, rgba(0, 150, 255, 0.45), transparent 55%),
+    radial-gradient(ellipse at 0% 0%, rgba(76, 40, 200, 0.45), transparent 50%),
+    #0a1838;
+}
+
+.daily-grid {
+  max-width: 1120px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas:
+    "intro puzzle"
+    "action puzzle";
+  grid-template-rows: auto 1fr;
+  column-gap: 3rem;
+}
+
+.daily-intro {
+  grid-area: intro;
+  align-self: end;
+  padding-top: 2.5rem;
+}
+
+.daily-action {
+  grid-area: action;
+}
+
+.daily-title {
+  font-size: clamp(2.1rem, 4.4vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 800;
+  margin: 0 0 1rem;
+}
+
+.daily-lead {
+  font-size: 1.2rem;
+  margin: 0 0 1.5rem;
+}
+
+.daily-blurb {
+  color: var(--text-muted);
+  margin: 0 0 1.75rem;
+}
+
+.daily-free {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin: 1rem 0 0;
+}
+
+.daily-free i {
+  color: var(--accent);
+}
+
+/* Its space is held while the puzzle loads, so nothing jumps when it appears. */
+.daily-puzzle {
+  grid-area: puzzle;
+  min-width: 0;
+  visibility: hidden;
+}
+
+.daily-puzzle.is-ready {
+  visibility: visible;
+  animation: daily-appear 0.4s ease-out;
+}
+
+.daily-puzzle[hidden] {
+  display: none;
+}
+
+@keyframes daily-appear {
+  from { opacity: 0; }
+}
+
+.daily-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem 0.75rem;
+  margin: 0 0 0.5rem;
+}
+
+.daily-list-name {
+  padding: 0.25rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(120, 160, 255, 0.2);
+  color: var(--heading);
+  font-weight: 700;
+}
+
+.daily-list-switch {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.daily-board {
+  height: clamp(320px, 42vw, 480px);
+  border-radius: 16px;
+  cursor: grab;
+  /* A sideways drag turns the board; up and down still scrolls the page. */
+  touch-action: pan-y;
+}
+
+.daily-board:active {
+  cursor: grabbing;
+}
+
+.daily-board:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.daily-board canvas {
+  display: block;
+}
+
+.daily-hint {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.25rem 0 0.75rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.daily-rack {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.45rem;
+  max-width: 460px;
+  min-height: 4rem;
+  margin: 0 auto;
+  padding: 0.6rem;
+  list-style: none;
+  border-radius: 16px;
+  background: rgba(120, 160, 255, 0.16);
+  container-type: inline-size;
+}
+
+.daily-tile {
+  --tile: #c97a30;
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 14%;
+  background: var(--tile);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.28),
+    inset 0 -3px 2px rgba(0, 0, 0, 0.22);
+  color: #fff;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.daily-tile--dl { --tile: #46b94f; }
+.daily-tile--tl { --tile: #2f8ff0; }
+.daily-tile--dw { --tile: #f5a70f; }
+.daily-tile--tw { --tile: #e23030; }
+
+.daily-tile-letter {
+  position: absolute;
+  inset: 0 12% 0 0;
+  display: grid;
+  place-items: center;
+  font-size: 8cqw;
+}
+
+.daily-tile-score {
+  position: absolute;
+  right: 11%;
+  bottom: 10%;
+  font-size: 3.2cqw;
+}
+
+.daily-tile-bonus {
+  position: absolute;
+  right: 9%;
+  top: 10%;
+  font-size: 2.2cqw;
+}
+
+@media (max-width: 768px) {
+  .daily-stage {
+    padding: 2rem 1.25rem 3rem;
+  }
+
+  .daily-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-template-areas:
+      "intro"
+      "puzzle"
+      "action";
+    text-align: center;
+  }
+
+  .daily-intro {
+    padding-top: 0;
+  }
+
+  .daily-lead {
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+  }
+
+  .daily-board {
+    height: 270px;
+  }
+
+  .daily-rack {
+    min-height: 3.3rem;
+  }
+
+  .daily-action {
+    margin-top: 1.5rem;
+  }
+
+  .daily-action .store-badges,
+  .daily-free {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-puzzle.is-ready {
+    animation: none;
+  }
+}

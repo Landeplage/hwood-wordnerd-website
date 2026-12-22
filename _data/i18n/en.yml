@@ -195,3 +195,25 @@ get:
       icon: ti-world
       status: soon
       status_label: Coming soon
+
+# Where a shared daily puzzle leads. Its board and rack come from the game server.
+daily:
+  title: Daily puzzle | Wordnerd 3D
+  description: One move, one try. Can you find the best move in today's puzzle?
+  eyebrow: Daily puzzle
+  label: "Daily puzzle #[number]"
+  # Over the board, by word list.
+  lists:
+    en: English puzzle
+    nb: Norwegian puzzle
+  # The way from another list's puzzle to this language's. Leave it out of a
+  # language that has no word list of its own.
+  switch: See the English one instead
+  heading: Can you find the best move?
+  lead: You get seven tiles and one try. Words can go in all six directions.
+  board_alt: Today's board, a 3D structure of letter tiles
+  drag_hint: Drag to turn the board
+  rack_label: Your tiles
+  blank_label: Blank tile
+  blurb: Play it in Wordnerd 3D, see how close you got to the best move and compare with your friends. There's a new puzzle every day.
+  free_note: Free to download.

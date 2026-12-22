@@ -11,6 +11,9 @@ app_store_provider_token: "128900764"
 # serves the listing in the visitor's own language and storefront.
 play_store_url_android: https://play.google.com/store/apps/details?id=com.hallingwood.wordnerd
 
+# The game server, for the open daily puzzle on /daily/.
+game_api_url: https://api.wordnerd3d.com
+
 # Localization. Codes are ISO 639-1 (Norwegian Bokmål is "nb", not "no").
 # The default language is served unprefixed at the site root; every other
 # language lives under /<code>/. Display strings live in _data/i18n/<code>.yml.
@@ -25,6 +28,7 @@ languages:
 # them by the reader's browser from every prefix, not only the root.
 reader_lang_paths:
   - /invite/
+  - /daily/
 
 # Give every page a `lang` without per-file front matter. Later scopes win in
 # Jekyll, so files under nb/ get "nb" and everything else falls back to "en".

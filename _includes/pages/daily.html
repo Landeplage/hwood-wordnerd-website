@@ -1,0 +1,66 @@
+{%- comment -%}
+Where a shared daily puzzle leads: the open puzzle, drawn from the game server's
+public endpoint, and the stores. ?w=<list> picks the word list, since the page's
+own language follows the reader; when the two differ, a link leads to the reader's.
+Without the puzzle (no answer, no WebGL) the
+rest of the page still stands.
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- assign td = t.daily -%}
+{%- assign td_en = t_en.daily -%}
+
+<section class="daily-stage">
+  <div class="container daily-grid">
+    <div class="daily-intro">
+      <span class="eyebrow" id="daily-label">{{ td.eyebrow | default: td_en.eyebrow }}</span>
+      <h1 class="daily-title">{{ td.heading | default: td_en.heading }}</h1>
+      <p class="daily-lead">{{ td.lead | default: td_en.lead }}</p>
+    </div>
+
+    <div class="daily-puzzle" id="daily-puzzle">
+      <p class="daily-list">
+        <span class="daily-list-name" id="daily-list-name"></span>
+        {%- comment -%} No English fallback: it would name the wrong language's puzzle. {%- endcomment -%}
+        {%- if td.switch %}
+        <a class="daily-list-switch" id="daily-list-switch" href="?w={{ lang }}" hidden>{{ td.switch }}</a>
+        {%- endif %}
+      </p>
+      <div class="daily-board" id="daily-board" role="img" aria-label="{{ td.board_alt | default: td_en.board_alt }}"></div>
+      <p class="daily-hint">
+        <i class="ti ti-rotate-3d" aria-hidden="true"></i>
+        {{ td.drag_hint | default: td_en.drag_hint }}
+      </p>
+      <ul class="daily-rack" id="daily-rack" aria-label="{{ td.rack_label | default: td_en.rack_label }}"></ul>
+    </div>
+    <noscript><style>.daily-puzzle { display: none; }</style></noscript>
+
+    <div class="daily-action">
+      <p class="daily-blurb">{{ td.blurb | default: td_en.blurb }}</p>
+      {% include store-badges.html %}
+      <p class="daily-free">
+        <i class="ti ti-download" aria-hidden="true"></i>
+        {{ td.free_note | default: td_en.free_note }}
+      </p>
+    </div>
+  </div>
+</section>
+
+{%- capture label -%}{{ td.label | default: td_en.label }}{%- endcapture -%}
+{%- capture blank_label -%}{{ td.blank_label | default: td_en.blank_label }}{%- endcapture -%}
+{%- assign js_file = site.static_files | where: "path", "/js/daily.js" | first %}
+<script type="importmap">
+  { "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.min.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+  } }
+</script>
+<script type="application/json" id="daily-config">
+  {
+    "api": {{ site.game_api_url | jsonify }},
+    "lang": {{ lang | jsonify }},
+    "label": {{ label | jsonify }},
+    "blank": {{ blank_label | jsonify }},
+    "listNames": {{ td.lists | default: td_en.lists | jsonify }}
+  }
+</script>
+<script type="module" src="/js/daily.js?v={{ js_file.modified_time | default: site.time | date: '%s' }}"></script>

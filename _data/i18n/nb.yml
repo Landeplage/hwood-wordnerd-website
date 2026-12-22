@@ -188,3 +188,21 @@ get:
       icon: ti-world
       status: soon
       status_label: Kommer snart
+
+daily:
+  title: Dagens utfordring | Wordnerd 3D
+  description: Ett trekk, ett forsøk. Finner du det beste trekket i dagens utfordring?
+  eyebrow: Dagens utfordring
+  label: "Dagens utfordring #[number]"
+  lists:
+    en: Engelsk utfordring
+    nb: Norsk utfordring
+  switch: Se den norske i stedet
+  heading: Finner du det beste trekket?
+  lead: Du får sju brikker og ett forsøk. Ord kan legges i alle seks retninger.
+  board_alt: Dagens brett, en 3D-struktur av bokstavbrikker
+  drag_hint: Dra for å snu brettet
+  rack_label: Brikkene dine
+  blank_label: Blank brikke
+  blurb: Spill den i Wordnerd 3D, se hvor nær du kom det beste trekket og sammenlign med vennene dine. Det kommer en ny utfordring hver dag.
+  free_note: Gratis å laste ned.
