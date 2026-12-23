@@ -59,3 +59,10 @@ with English as the fallback. When it isn't the reader's language, a link leads 
 [opening the device's store](_includes/store-redirect.html) once per tab.
 For QR campaigns, `/get/?ct=<CODE>` adds the configured provider token, campaign code
 and `mt=8` to both automatic and manual App Store links.
+
+## Link preview images
+
+`content/img/og-image.jpg` (every page) and `content/img/<code>/og-daily.jpg` (the daily puzzle) are
+rendered from the game's tiles by `editor/og_image/og_image.tscn` in the client repo; its script
+holds the texts and the command. A page's own image is `og_image` under its key in `_data/i18n/`.
+Apps cache previews by address, so give a redesigned image a new file name.

@@ -16,7 +16,7 @@ lang_names:
 
 # Only artwork that actually exists in content/img/nb/ is listed here. Keys left
 # out fall back to the English asset, so add each one — together with its *_alt
-# text — as the file lands. Still missing: og-image.png.
+# text — as the file lands.
 images:
   app_store_badge: /content/img/nb/app_store_badge.svg
   app_store_badge_alt: Last ned fra App Store
@@ -192,6 +192,7 @@ get:
 daily:
   title: Dagens utfordring | Wordnerd 3D
   description: Ett trekk, ett forsøk. Finner du det beste trekket i dagens utfordring?
+  og_image: /content/img/nb/og-daily.jpg
   eyebrow: Dagens utfordring
   label: "Dagens utfordring #[number]"
   lists:

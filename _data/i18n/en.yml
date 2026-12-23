@@ -24,7 +24,7 @@ images:
   app_store_badge_alt: Download on the App Store
   play_store_badge: /content/img/en/play_store_badge.png
   play_store_badge_alt: Get it on Google Play
-  og_image: /content/img/en/og-image.png
+  og_image: /content/img/og-image.jpg
   screenshot01: /content/img/en/screenshot_01.png
   screenshot01_alt: Screenshot
   screenshot02: /content/img/en/screenshot_02.png
@@ -200,6 +200,7 @@ get:
 daily:
   title: Daily puzzle | Wordnerd 3D
   description: One move, one try. Can you find the best move in today's puzzle?
+  og_image: /content/img/en/og-daily.jpg
   eyebrow: Daily puzzle
   label: "Daily puzzle #[number]"
   # Over the board, by word list.
