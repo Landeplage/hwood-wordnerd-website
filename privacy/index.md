@@ -6,7 +6,7 @@ description: Privacy policy for Wordnerd 3D.
 
 # Privacy Policy
 
-**Last updated:** 07.11.2026
+**Last updated:** 23.12.2026
 
 Hållingwood A/S ("Hållingwood", "we", "us") respects your privacy and is committed to protecting your personal data. This policy explains what data we collect when you use Wordnerd 3D (the "Game"), our website, and our download links; why we collect it; how we use it; and what rights you have.
 
@@ -24,7 +24,7 @@ For any question about this policy or your personal data, contact us at <{{ site
 
 ## 2. What data we collect and why
 
-We only collect data we need to operate the Game. The categories below describe everything we process.
+We use the data described below to operate and improve the Game.
 
 ### Account data
 
@@ -55,6 +55,16 @@ We only collect data we need to operate the Game. The categories below describe 
 **Purpose:** operate the multiplayer service, diagnose bugs, prevent abuse, maintain service security.  
 **Legal basis:** legitimate interest (GDPR Art. 6(1)(f)) — specifically, our interest in running a stable, secure service. We have weighed this against your privacy interests and consider the impact minimal.  
 **Retention:** server logs are kept for up to 30 days, then deleted or aggregated. IP addresses in logs are truncated.
+
+### App usage and invitations
+
+We record the order and timing of actions such as opening a screen, finishing a tutorial, starting a game or seeing an interstitial ad. Each timeline has a random session ID. It includes device model, operating system, app version, language, country estimated from the IP address, sign-in status, a range for games played, Premium status and whether an invitation was present. It excludes player IDs, names, chat messages and the words you play.
+
+Before sign-in, a random installation ID lets us recognise visits across restarts. Signing in, including as a guest, starts a separate timeline without that ID. We do not use these timelines to track you across other apps or to target ads. The app can queue timelines locally while offline and send them when connected.
+
+If you install through a Google Play invitation, the app saves the inviter’s username on your device so you can finish signing in after a restart. The invitation expires after 24 hours. The app clears it when handled, replaced or found to have expired.
+
+**Purpose and legal basis** — Our legitimate interest in improving the Game, including finding where players get stuck in the tutorial and understanding which features they use (GDPR Art. 6(1)(f)). We use invitation details to open the game invitation you requested (GDPR Art. 6(1)(b)).
 
 ### Purchase data (Wordnerd Premium)
 
@@ -128,6 +138,7 @@ We do not transfer your data to any other third parties except where required by
 | Server logs (technical) | Up to 30 days                                        |
 | IP addresses            | Truncated; not stored long-term in identifiable form |
 | QR campaign scan data   | 400 days                                              |
+| App usage timelines     | Server cleanup runs hourly and deletes timelines older than 90 days |
 | Purchase receipts       | 5 years (Norwegian bookkeeping law)                  |
 | Push notification token | Until you delete your account                        |
 | Inactive accounts       | Accounts inactive for 3 years are deleted            |

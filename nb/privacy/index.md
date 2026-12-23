@@ -6,7 +6,7 @@ description: Personvernerklæring for Wordnerd 3D.
 
 # Personvernerklæring
 
-**Sist oppdatert:** 07.11.2026
+**Sist oppdatert:** 23.12.2026
 
 Hållingwood A/S («Hållingwood», «vi», «oss») respekterer personvernet ditt og er opptatt av å beskytte personopplysningene dine. Denne erklæringen forklarer hvilke opplysninger vi samler inn når du bruker Wordnerd 3D («Spillet»), nettstedet vårt og nedlastingslenkene våre, hvorfor vi samler dem inn, hvordan vi bruker dem, og hvilke rettigheter du har.
 
@@ -24,7 +24,7 @@ Har du spørsmål om denne erklæringen eller personopplysningene dine, kontakt 
 
 ## 2. Hvilke opplysninger vi samler inn, og hvorfor
 
-Vi samler kun inn opplysninger vi trenger for å drive Spillet. Kategoriene nedenfor beskriver alt vi behandler.
+Vi bruker opplysningene nedenfor til å drive og forbedre Spillet.
 
 ### Kontoopplysninger
 
@@ -55,6 +55,16 @@ Vi samler kun inn opplysninger vi trenger for å drive Spillet. Kategoriene nede
 **Formål:** drive flerspillertjenesten, feilsøke, forhindre misbruk og opprettholde sikkerheten i tjenesten.  
 **Behandlingsgrunnlag:** berettiget interesse (GDPR art. 6 nr. 1 bokstav f) — nærmere bestemt vår interesse i å drive en stabil og sikker tjeneste. Vi har veid dette mot personverninteressene dine og vurderer inngrepet som minimalt.  
 **Lagringstid:** serverlogger lagres i inntil 30 dager, og slettes eller aggregeres deretter. IP-adresser i logger avkortes.
+
+### Bruk av appen og invitasjoner
+
+Vi registrerer rekkefølgen og tidspunktet for handlinger som å åpne en meny, fullføre opplæringen, starte et parti eller se en helskjermsannonse. Hver tidslinje får en tilfeldig økt-ID. Den inneholder enhetsmodell, operativsystem, appversjon, språk, land anslått ut fra IP-adressen, innloggingsstatus, omtrentlig antall spilte partier, Premium-status og om det forelå en invitasjon. Spiller-ID, navn, chatmeldinger og ordene du legger, er utelatt.
+
+Før innlogging bruker vi en tilfeldig installasjons-ID for å kjenne igjen besøk på tvers av omstarter. Når du logger inn, også som gjest, starter en egen tidslinje uten denne ID-en. Vi bruker ikke tidslinjene til å spore deg på tvers av apper eller til å målrette annonser. Appen kan lagre tidslinjer lokalt når du er frakoblet og sende dem når du er på nett igjen.
+
+Hvis du installerer appen via en invitasjon i Google Play, lagrer appen brukernavnet til den som inviterte deg, på enheten din. Da kan du fullføre innloggingen etter en omstart. Invitasjonen utløper etter 24 timer. Appen sletter den når den er behandlet, erstattet eller registrert som utløpt.
+
+**Formål og behandlingsgrunnlag** — Vi har en berettiget interesse i å forbedre Spillet, blant annet ved å se hvor spillere står fast i opplæringen og hvilke funksjoner de bruker (GDPR art. 6 nr. 1 bokstav f). Vi bruker invitasjonsopplysningene til å åpne spillinvitasjonen du har bedt om (GDPR art. 6 nr. 1 bokstav b).
 
 ### Kjøpsopplysninger (Wordnerd Premium)
 
@@ -128,6 +138,7 @@ Vi overfører ikke opplysningene dine til andre tredjeparter, med mindre vi er r
 | Serverlogger (tekniske) | Inntil 30 dager                                      |
 | IP-adresser             | Avkortet; lagres ikke over tid i identifiserbar form |
 | QR-kampanjedata         | 400 dager                                             |
+| Tidslinjer for bruk av appen | Serveren sletter hver time tidslinjer som er eldre enn 90 dager |
 | Kjøpskvitteringer       | 5 år (bokføringsloven)                               |
 | Token for push-varsler  | Til du sletter kontoen din                           |
 | Inaktive kontoer        | Kontoer som er inaktive i 3 år, slettes              |
