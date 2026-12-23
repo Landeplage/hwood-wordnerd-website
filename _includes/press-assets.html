@@ -67,7 +67,7 @@
           {% for number in (1..4) %}
             {% capture image_path %}/content/img/{{ screenshot_language }}/{{ file_prefix }}0{{ number }}.png{% endcapture %}
             <a class="asset-card" href="{{ image_path }}" target="_blank" rel="noopener noreferrer">
-              <img src="{{ image_path }}" alt="Wordnerd 3D — {{ p.screenshot }} {{ number }}, {{ device_name }}, {{ language_name }}" width="{{ image_width }}" height="{{ image_height }}" loading="lazy">
+              <img src="{{ image_path }}" alt="Wordnerd 3D | {{ p.screenshot }} {{ number }}, {{ device_name }}, {{ language_name }}" width="{{ image_width }}" height="{{ image_height }}" loading="lazy">
               <span class="asset-caption"><span>{{ p.screenshot }} {{ number }}</span>{{ image_width }} × {{ image_height }} px · PNG</span>
             </a>
           {% endfor %}

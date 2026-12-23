@@ -2,9 +2,9 @@
 Title, description, social cards and language alternates for the current page.
 
 Titles/descriptions resolve in this order:
-  1. page front matter          — long-form pages (press, privacy, terms)
-  2. t[tkey]                    — pages whose copy lives in _data/i18n
-  3. t_en[tkey]                 — fallback for an untranslated key
+  1. page front matter          - long-form pages (press, privacy, terms)
+  2. t[tkey]                    - pages whose copy lives in _data/i18n
+  3. t_en[tkey]                 - fallback for an untranslated key
   4. the site title/description
 
 `ref` and `tkey` come from i18n.html. A page may set `translated: [en]` to
@@ -20,10 +20,10 @@ alternates entirely.
 {%- assign p_langs = page.translated | default: site.languages -%}
 {%- comment -%}
 Social cards render as prose rather than as a browser tab, where a pipe reads
-as markup. Swap it for an em dash in the OG/Twitter titles only — the <title>
+as markup. Swap it for a dash in the OG/Twitter titles only - the <title>
 element keeps the pipe.
 {%- endcomment -%}
-{%- assign og_title = p_title | replace: " | ", " — " -%}
+{%- assign og_title = p_title | replace: " | ", " - " -%}
     <title>{{ p_title }}</title>
     <meta name="description" content="{{ p_desc }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">

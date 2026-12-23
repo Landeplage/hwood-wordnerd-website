@@ -16,11 +16,11 @@ still emitting a real "/GET/index.html" on the case-sensitive Linux box that
 actually builds and serves the site (GitHub Pages).
 
 QR codes read better in all-caps (denser byte-mode encoding), so the printed
-code points at https://wordnerd3d.com/GET — this is that route. /get/ is the
+code points at https://wordnerd3d.com/GET - this is that route. /get/ is the
 canonical, indexable copy; this one is a thin noindex mirror.
 
 Known limitation: because of the case-insensitivity above, `docker compose up`
-on a Mac can't render /get/ and /GET/ as distinct pages locally — they share
+on a Mac can't render /get/ and /GET/ as distinct pages locally - they share
 one entry in the local `_site/` output. Both pages render identical content
 regardless (same include), so this only affects local preview of the
 uppercase-specific front matter, never production.

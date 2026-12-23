@@ -1287,7 +1287,7 @@ main > .invite-stage:first-child {
   }
 }
 
-/* Scattered rather than evenly spaced — an even grid reads as a pattern, and
+/* Scattered rather than evenly spaced - an even grid reads as a pattern, and
    the tiles are meant to look dropped. */
 .invite-tile--1 { --tilt: -12deg; top: 8%;  left: 4%;  animation-delay: 0s; }
 .invite-tile--2 { --tilt: 8deg;   top: 26%; left: 12%; animation-delay: -2.5s; width: 52px; height: 52px; font-size: 1.6rem; }
@@ -1498,7 +1498,7 @@ main > .invite-stage:first-child {
   width: 100%;
   height: auto;
   /* Flush with the floor of the stage, so the arm is cropped by the section
-     edge and reads as continuing off-screen. No float animation here — lifting
+     edge and reads as continuing off-screen. No float animation here - lifting
      the image would open a gap underneath it. The -1px absorbs sub-pixel
      rounding, which otherwise leaves a hairline of stage under the art. */
   display: block;
@@ -1653,7 +1653,7 @@ main > .invite-stage:first-child {
   height: 76px;
   border-radius: 18px;
   /* The base `img` rule makes images block-level, so the card's
-     text-align: center can't reach it — auto margins do. */
+     text-align: center can't reach it - auto margins do. */
   margin: 0 auto 1.5rem;
   box-shadow:
     0 0 0 1px rgba(255, 255, 255, 0.08),
@@ -1753,7 +1753,7 @@ main > .invite-stage:first-child {
 
   /* Once all three no longer fit on one row, stop them growing. Growing is
      what fills the card edge-to-edge at full width, but on a wrapped row it
-     sizes each row independently — leaving the odd tile out wider than the
+     sizes each row independently - leaving the odd tile out wider than the
      two above it. Fixed-basis tiles stay identical whichever row they land
      on, and justify-content keeps every row centered. */
   .get-platform {

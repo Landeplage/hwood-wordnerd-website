@@ -5,7 +5,7 @@ guessing, and closes the menu the way a menu is expected to close.
 Only lists languages the page actually exists in, so a page that sets
 `translated: [en]` never offers a link to a URL that would 404.
 
-Requires `lang`, `t` and `ref` in scope — include i18n.html first.
+Requires `lang`, `t` and `ref` in scope - include i18n.html first.
 {%- endcomment -%}
 {%- assign switch_langs = page.translated | default: site.languages -%}
 {%- assign lang_label = t.nav.lang_aria | default: t_en.nav.lang_aria -%}

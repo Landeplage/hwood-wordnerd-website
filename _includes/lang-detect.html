@@ -5,7 +5,7 @@ before first paint.
 
 Four rules keep this loop-free by construction:
   1. Only unprefixed pages redirect. A /nb/ page never does.
-  2. An explicit choice in localStorage always wins — including "en", which is
+  2. An explicit choice in localStorage always wins - including "en", which is
      what makes "I clicked English" stick on a Norwegian browser.
   3. Auto-detection runs at most once per tab, and uses location.replace() so
      the Back button leaves the site instead of bouncing.
@@ -20,7 +20,7 @@ it and at most one redirect happens. The prefixed copy still serves its own
 language to crawlers, so a link preview speaks the sharer's language.
 
 Crawlers that don't run JS see the plain default-language page, which is what
-the canonical and hreflang tags advertise — no cloaking.
+the canonical and hreflang tags advertise - no cloaking.
 {%- endcomment -%}
 {%- include i18n.html -%}
 {%- assign follows_reader = false -%}

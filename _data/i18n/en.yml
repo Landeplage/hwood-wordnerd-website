@@ -5,7 +5,7 @@
 # rather than to a blank page.
 #
 # Caution: the Liquid `default` filter treats an empty string as missing, so
-# never use "" here to mean "intentionally blank" — use a real value.
+# never use "" here to mean "intentionally blank" - use a real value.
 
 meta:
   html_lang: en
@@ -55,7 +55,7 @@ footer:
 
 home:
   title: Wordnerd 3D | The word game with depth
-  description: Wordnerd 3D — a word puzzle game by Hållingwood A/S. Available on the App Store and Google Play.
+  description: Wordnerd 3D - a word puzzle game by Hållingwood A/S. Available on the App Store and Google Play.
   hero_title: Wordnerd 3D
   hero_lead: The word game where you build words in three dimensions. Stack, spell and score with friends!
   hero_phone_alt: Wordnerd 3D on a phone
@@ -110,11 +110,11 @@ press:
   download_all: Download everything
   assets_note: Open any preview for the original, full-resolution PNG.
   logos: Logos and app icon
-  logo_3d: Logo — 3D
-  logo_flat: Logo — flat
+  logo_3d: Logo | 3D
+  logo_flat: Logo | flat
   app_icon: App icon
-  art_landscape: Key art — landscape
-  art_portrait: Key art — portrait
+  art_landscape: Key art | landscape
+  art_portrait: Key art | portrait
   screenshots: Screenshots
   screenshots_note: Captured on iPhone and iPad. Choose a language and device to browse the originals.
   language: Language
@@ -138,7 +138,7 @@ support:
       q: How do I restore my purchases?
       a: Go to the settings menu in the app and tap "Restore Purchases." Make sure you are signed in with the same account used to make the original purchase.
     - icon: ti-bug
-      q: I found a bug — how do I report it?
+      q: I found a bug - how do I report it?
       a: Please send a bug report to the support email above with a detailed description of the issue, steps to reproduce it, and any relevant screenshots or device information.
     - icon: ti-book
       q: The wordlist is missing a word!
@@ -153,10 +153,10 @@ invite:
   heading: Wordnerd 3D
   headline: You've been invited to play Wordnerd 3D!
   # [name] is replaced with the inviter's username from the ?u= query parameter.
-  # Keep the placeholder — locales that need the name mid-sentence depend on it.
+  # Keep the placeholder - locales that need the name mid-sentence depend on it.
   headline_from: "[name] has invited you to play Wordnerd 3D!"
   blurb: "A word game like no other: build words in three dimensions, in all six directions, and outsmart your friends."
-  hint: "After installing, tap the invite link in your message again — or search for [name] in the app."
+  hint: "After installing, tap the invite link in your message again - or search for [name] in the app."
   copy_username: Copy username
   copied: Copied
   eyebrow: You're invited
@@ -175,7 +175,7 @@ invite:
 # glimpse this for an instant; everyone else reads it as the actual page.
 get:
   title: Get Wordnerd 3D
-  description: Download Wordnerd 3D — available now on the App Store and Google Play, with web coming soon.
+  description: Download Wordnerd 3D - available now on the App Store and Google Play, with web coming soon.
   eyebrow: Get the app
   heading: Wordnerd 3D
   blurb: "A word game like no other: build words in three dimensions, in all six directions, and outsmart your friends."

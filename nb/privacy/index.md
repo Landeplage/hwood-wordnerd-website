@@ -53,7 +53,7 @@ Vi bruker opplysningene nedenfor til å drive og forbedre Spillet.
 - Tidspunkter for tilkobling og frakobling
 
 **Formål:** drive flerspillertjenesten, feilsøke, forhindre misbruk og opprettholde sikkerheten i tjenesten.  
-**Behandlingsgrunnlag:** berettiget interesse (GDPR art. 6 nr. 1 bokstav f) — nærmere bestemt vår interesse i å drive en stabil og sikker tjeneste. Vi har veid dette mot personverninteressene dine og vurderer inngrepet som minimalt.  
+**Behandlingsgrunnlag:** berettiget interesse (GDPR art. 6 nr. 1 bokstav f) - nærmere bestemt vår interesse i å drive en stabil og sikker tjeneste. Vi har veid dette mot personverninteressene dine og vurderer inngrepet som minimalt.  
 **Lagringstid:** serverlogger lagres i inntil 30 dager, og slettes eller aggregeres deretter. IP-adresser i logger avkortes.
 
 ### Bruk av appen og invitasjoner
@@ -62,9 +62,11 @@ Vi registrerer rekkefølgen og tidspunktet for handlinger som å åpne en meny, 
 
 Før innlogging bruker vi en tilfeldig installasjons-ID for å kjenne igjen besøk på tvers av omstarter. Når du logger inn, også som gjest, starter en egen tidslinje uten denne ID-en. Vi bruker ikke tidslinjene til å spore deg på tvers av apper eller til å målrette annonser. Appen kan lagre tidslinjer lokalt når du er frakoblet og sende dem når du er på nett igjen.
 
+Vi kan lagre daglig statistikk uten tidsbegrensning for å sammenligne appversjoner og se hvordan bruken av funksjoner endrer seg over tid. Vi kan for eksempel bruke installasjons-ID-en til å måle hvor ofte opplæringen fullføres innen sju dager etter at velkomstskjermen ble vist første gang, også på tvers av omstarter. Vi lagrer bare tall for grupper i disse oversiktene. De inneholder verken økt-ID, installasjons-ID, nøyaktige tidspunkter eller rekkefølgen på handlingene til den enkelte.
+
 Hvis du installerer appen via en invitasjon i Google Play, lagrer appen brukernavnet til den som inviterte deg, på enheten din. Da kan du fullføre innloggingen etter en omstart. Invitasjonen utløper etter 24 timer. Appen sletter den når den er behandlet, erstattet eller registrert som utløpt.
 
-**Formål og behandlingsgrunnlag** — Vi har en berettiget interesse i å forbedre Spillet, blant annet ved å se hvor spillere står fast i opplæringen og hvilke funksjoner de bruker (GDPR art. 6 nr. 1 bokstav f). Vi bruker invitasjonsopplysningene til å åpne spillinvitasjonen du har bedt om (GDPR art. 6 nr. 1 bokstav b).
+**Formål og behandlingsgrunnlag** - Vi har en berettiget interesse i å forbedre Spillet, blant annet ved å se hvor spillere står fast i opplæringen og hvilke funksjoner de bruker (GDPR art. 6 nr. 1 bokstav f). Vi bruker invitasjonsopplysningene til å åpne spillinvitasjonen du har bedt om (GDPR art. 6 nr. 1 bokstav b).
 
 ### Kjøpsopplysninger (Wordnerd Premium)
 
@@ -92,7 +94,7 @@ Hvis du går videre til Apple App Store, inkluderer vi den korte kampanjekoden i
 
 **Formål:** måle hvilke fysiske kampanjer som er nyttige, forbedre hvordan vi markedsfører Spillet, utarbeide samlet statistikk og beskytte tjenesten mot automatisert misbruk.
 
-**Behandlingsgrunnlag:** berettiget interesse (GDPR art. 6 nr. 1 bokstav f) — nærmere bestemt vår interesse i å forstå effekten av vår egen markedsføring ved hjelp av begrensede førstepartsdata. Vi begrenser opplysningene, bruker dem ikke til å bygge individuelle profiler og deler dem ikke med annonsenettverk.
+**Behandlingsgrunnlag:** berettiget interesse (GDPR art. 6 nr. 1 bokstav f) - nærmere bestemt vår interesse i å forstå effekten av vår egen markedsføring ved hjelp av begrensede førstepartsdata. Vi begrenser opplysningene, bruker dem ikke til å bygge individuelle profiler og deler dem ikke med annonsenettverk.
 
 **Lagringstid:** individuelle skanningsoppføringer slettes etter 400 dager.
 
@@ -112,7 +114,7 @@ Dette ønsker vi å være tydelig på:
 - Vi samler ikke inn nøyaktige posisjonsdata.
 - Vi har ikke tilgang til kontaktene, bildene, mikrofonen eller kameraet ditt.
 - Vi selger eller leier ikke ut personopplysningene dine til noen.
-- Vi bruker ikke opplysningene dine til profilering for atferdsbasert annonsering. (Reklamen i gratisversjonen leveres av AdMob — se punkt 4.)
+- Vi bruker ikke opplysningene dine til profilering for atferdsbasert annonsering. (Reklamen i gratisversjonen leveres av AdMob - se punkt 4.)
 
 ## 4. Tredjeparter som behandler opplysninger på våre vegne
 
@@ -139,6 +141,7 @@ Vi overfører ikke opplysningene dine til andre tredjeparter, med mindre vi er r
 | IP-adresser             | Avkortet; lagres ikke over tid i identifiserbar form |
 | QR-kampanjedata         | 400 dager                                             |
 | Tidslinjer for bruk av appen | Serveren sletter hver time tidslinjer som er eldre enn 90 dager |
+| Daglig statistikk om bruk av appen | Vi kan lagre tall for grupper uten tidsbegrensning |
 | Kjøpskvitteringer       | 5 år (bokføringsloven)                               |
 | Token for push-varsler  | Til du sletter kontoen din                           |
 | Inaktive kontoer        | Kontoer som er inaktive i 3 år, slettes              |
@@ -149,13 +152,13 @@ Når du ber om sletting, fjerner eller anonymiserer vi personopplysningene dine 
 
 Etter GDPR har du følgende rettigheter knyttet til personopplysningene dine:
 
-- **Innsyn** — be om en kopi av personopplysningene vi har om deg
-- **Retting** — få rettet uriktige eller ufullstendige opplysninger
-- **Sletting** («retten til å bli glemt») — be om at opplysningene dine slettes
-- **Begrensning** — be om at vi begrenser behandlingen av opplysningene dine
-- **Dataportabilitet** — få opplysningene dine i et strukturert, maskinlesbart format
-- **Innsigelse** — protestere mot behandling basert på berettiget interesse
-- **Trekke tilbake samtykke** — når som helst trekke tilbake samtykke til behandling som bygger på samtykke
+- **Innsyn** - be om en kopi av personopplysningene vi har om deg
+- **Retting** - få rettet uriktige eller ufullstendige opplysninger
+- **Sletting** («retten til å bli glemt») - be om at opplysningene dine slettes
+- **Begrensning** - be om at vi begrenser behandlingen av opplysningene dine
+- **Dataportabilitet** - få opplysningene dine i et strukturert, maskinlesbart format
+- **Innsigelse** - protestere mot behandling basert på berettiget interesse
+- **Trekke tilbake samtykke** - når som helst trekke tilbake samtykke til behandling som bygger på samtykke
 
 Du kan bruke retten til sletting direkte i Spillet: **Innstillinger → Konto → Slett konto**. Uten appen, se [Slett kontoen din](/nb/delete-account/) for hvordan du ber oss om det, og hva som slettes og beholdes.
 

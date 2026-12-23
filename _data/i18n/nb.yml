@@ -1,7 +1,7 @@
 # Norwegian Bokmål (nb) display strings. Mirrors _data/i18n/en.yml.
 #
 # Any key omitted here falls back to the English value at render time, so it is
-# safe to leave a key out until it has been translated — but never write "" to
+# safe to leave a key out until it has been translated - but never write "" to
 # mean "blank", since the Liquid `default` filter treats that as missing.
 
 meta:
@@ -15,8 +15,8 @@ lang_names:
   nb: Norsk
 
 # Only artwork that actually exists in content/img/nb/ is listed here. Keys left
-# out fall back to the English asset, so add each one — together with its *_alt
-# text — as the file lands.
+# out fall back to the English asset, so add each one - together with its *_alt
+# text - as the file lands.
 images:
   app_store_badge: /content/img/nb/app_store_badge.svg
   app_store_badge_alt: Last ned fra App Store
@@ -52,7 +52,7 @@ footer:
 
 home:
   title: Wordnerd 3D | Ordspillet med dybde
-  description: Wordnerd 3D — et ordspill fra Hållingwood A/S. Tilgjengelig i App Store og Google Play.
+  description: Wordnerd 3D - et ordspill fra Hållingwood A/S. Tilgjengelig i App Store og Google Play.
   hero_title: Wordnerd 3D
   hero_lead: Ordspillet der du legger ord i tre dimensjoner. Spill med venner og familie!
   hero_phone_alt: Wordnerd 3D på en mobil
@@ -107,11 +107,11 @@ press:
   download_all: Last ned alt
   assets_note: Åpne en forhåndsvisning for å se originalen som PNG i full oppløsning.
   logos: Logoer og appikon
-  logo_3d: Logo — 3D
-  logo_flat: Logo — flat
+  logo_3d: Logo | 3D
+  logo_flat: Logo | flat
   app_icon: Appikon
-  art_landscape: Key art — liggende
-  art_portrait: Key art — stående
+  art_landscape: Key art | liggende
+  art_portrait: Key art | stående
   screenshots: Skjermbilder
   screenshots_note: Tatt på iPhone og iPad. Velg språk og enhet for å se originalene.
   language: Språk
@@ -135,7 +135,7 @@ support:
       q: Hvordan gjenoppretter jeg kjøpene mine?
       a: Gå til innstillingene i appen og trykk «Gjenopprett kjøp». Pass på at du er logget inn med samme konto som ble brukt til det opprinnelige kjøpet.
     - icon: ti-bug
-      q: Jeg har funnet en feil — hvordan melder jeg fra?
+      q: Jeg har funnet en feil - hvordan melder jeg fra?
       a: Send en feilrapport til støtteadressen over med en detaljert beskrivelse av problemet, hvordan feilen kan gjenskapes, og eventuelle skjermbilder eller opplysninger om enheten.
     - icon: ti-book
       q: Ordlisten mangler et ord!
@@ -150,10 +150,10 @@ invite:
   heading: Wordnerd 3D
   headline: Du er invitert til å spille Wordnerd 3D!
   # [name] erstattes med brukernavnet til den som inviterer, fra ?u=-parameteren.
-  # Behold plassholderen — språk som trenger navnet midt i setningen er avhengig av den.
+  # Behold plassholderen - språk som trenger navnet midt i setningen er avhengig av den.
   headline_from: "[name] har invitert deg til å spille Wordnerd 3D!"
   blurb: "Et ordspill ulikt alle andre: Bygg ord i tre dimensjoner, i alle seks retninger, og overlist vennene dine."
-  hint: "Etter at du har installert, trykk på invitasjonslenken i meldingen på nytt — eller søk opp [name] i appen."
+  hint: "Etter at du har installert, trykk på invitasjonslenken i meldingen på nytt - eller søk opp [name] i appen."
   copy_username: Kopier brukernavn
   copied: Kopiert
   eyebrow: Du er invitert
@@ -169,7 +169,7 @@ invite:
 
 get:
   title: Last ned Wordnerd 3D
-  description: Last ned Wordnerd 3D — tilgjengelig nå i App Store og Google Play, med nettversjon på vei.
+  description: Last ned Wordnerd 3D - tilgjengelig nå i App Store og Google Play, med nettversjon på vei.
   eyebrow: Last ned appen
   heading: Wordnerd 3D
   blurb: "Et ordspill ulikt alle andre: Bygg ord i tre dimensjoner, i alle seks retninger, og overlist vennene dine."

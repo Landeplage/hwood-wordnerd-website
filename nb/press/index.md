@@ -22,7 +22,7 @@ Wordnerd 3D er et ordspill der spillerne bytter på å legge brikker på et tred
 <details class="press-gameplay" markdown="1">
 <summary>Slik spiller du</summary>
 
-Begge spillerne har et brikkestativ med 7 brikker som kan legges på brettet for å danne ord. Hver brikke har én bokstav og en poengverdi. Nye ord må henge sammen med minst én brikke som allerede ligger på brettet. Etter hvert som brikker legges ut, trekker spillerne nye tilfeldige brikker fra brikkeposen — som inneholder omtrent 100 brikker ved starten av hvert parti.
+Begge spillerne har et brikkestativ med 7 brikker som kan legges på brettet for å danne ord. Hver brikke har én bokstav og en poengverdi. Nye ord må henge sammen med minst én brikke som allerede ligger på brettet. Etter hvert som brikker legges ut, trekker spillerne nye tilfeldige brikker fra brikkeposen - som inneholder omtrent 100 brikker ved starten av hvert parti.
 
 Noen av brikkene er spesielle bonusbrikker. Den grønne DL-brikken (double letter) dobler poengene for den brikken. Den blå TL-brikken (triple letter) tredobler den. Den gule DW-ruten (double word) dobler poengene for hele ordet. Den røde TW-ruten (triple word) tredobler det. Kombinerer du flere bonuser, kan poengene vokse eksplosivt!
 

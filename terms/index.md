@@ -109,7 +109,7 @@ After termination, the licences and rights granted to you under these Terms end.
 
 ## 10. Intellectual property
 
-The Service and all materials in it — including the game design, code, graphics, text, sounds, and the Wordnerd name and logo — are owned by Hållingwood or our licensors and are protected by copyright, trademark, and other laws.
+The Service and all materials in it - including the game design, code, graphics, text, sounds, and the Wordnerd name and logo - are owned by Hållingwood or our licensors and are protected by copyright, trademark, and other laws.
 
 You may not copy, modify, distribute, or create derivative works based on the Service, except as expressly permitted by these Terms or by applicable mandatory law.
 

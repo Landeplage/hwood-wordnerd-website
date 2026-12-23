@@ -109,7 +109,7 @@ Etter opphør bortfaller lisensene og rettighetene du er gitt etter disse Vilkå
 
 ## 10. Immaterielle rettigheter
 
-Tjenesten og alt materiale i den — inkludert spilldesign, kode, grafikk, tekst, lyd, navnet og logoen Wordnerd — eies av Hållingwood eller våre lisensgivere, og er beskyttet av opphavsrett, varemerkerett og annen lovgivning.
+Tjenesten og alt materiale i den - inkludert spilldesign, kode, grafikk, tekst, lyd, navnet og logoen Wordnerd - eies av Hållingwood eller våre lisensgivere, og er beskyttet av opphavsrett, varemerkerett og annen lovgivning.
 
 Du kan ikke kopiere, endre, distribuere eller lage bearbeidelser basert på Tjenesten, ut over det som uttrykkelig er tillatt etter disse Vilkårene eller etter ufravikelig lovgivning.
 
